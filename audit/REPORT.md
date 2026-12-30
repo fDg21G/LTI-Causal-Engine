@@ -1,6 +1,6 @@
 # Forensic audit of LTI-Causal-Engine (Step 1)
 
-Audited: the 12-page PDF on `main` (9dccf52), all 14 commits, and `src/lti_engine.py`. No core file was changed.
+Audited: the 12-page PDF on `main` (9dccf52), all 15 commits, and `src/lti_engine.py`. No core file was changed.
 Scripts are in `audit/`, their output in `audit/results/`. Run with `python audit/0N_*.py` (needs numpy, scipy, pandas, statsmodels).
 
 **Evidence labels.** *Proven*: follows from the code, git history or printed numbers. *Reproduced*: seen by running the code on real or stated data. *Reconstructed*: seen on generators written for this audit, because the paper's are missing. These show a mechanism exists, not that it produced the paper's number.
