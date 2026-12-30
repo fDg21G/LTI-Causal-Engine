@@ -1,0 +1,34 @@
+== Table 2: smallest n per family for which every printed % is k/n
+  Lagged      (20, 25, 90) -> n is a multiple of 20
+  Oscillator  (0, 20, 100) -> n is a multiple of 5
+  RandomWalk  (70, 75, 100) -> n is a multiple of 20
+  Step        (100, 100) -> n is a multiple of 1
+  mean Layer1 47.5 | mean Full 55.0
+  mean Layer2 excluding the '-' row: 96.67 | counting '-' as 100: 97.50 (printed 97.5)
+  text: Layer1 2/20=10%; but Table 2 Step row alone gives Layer1 >= 5/20 = 25% at n=5
+  text full engine 12/20: L2 10/14 right -> L1 2/6 right
+== Table 3: counts out of 270
+  Mixed    [269, 51, 11] rounds back: True
+  ARMA     [268, 139, 86] rounds back: True
+  ExpDecay [255, 203, 270] rounds back: True
+  Lagged   [248, 144, 270] rounds back: True
+  Osc      [247, 142, 128] rounds back: True
+  RW       [194, 147, 28] rounds back: True
+  Poly     [154, 248, 91] rounds back: True
+  Trend    [137, 203, 0] rounds back: True
+  Conf     [132, 146, 0] rounds back: True
+  Step     [3, 166, 270] rounds back: True
+  totals [1907, 1589, 1154] ['70.6%', '58.9%', '42.7%'] (printed 1907; 70.6/58.9/42.7)
+  Layer split: 626*.538+2074*.757 = 1907
+  two-proportion z LTI vs ANM: z=9.1, two-sided p=1.3e-19
+  two-proportion z LTI vs IGCI: z=20.7, two-sided p=5.3e-95
+== Theorem 3 bound T >= c s^2/tau^2 log(1/delta), c=200, tau=.5, delta=.05
+  sigma=0.05: with log term 6; without 2
+  sigma=0.1: with log term 24; without 8
+  sigma=0.2: with log term 96; without 32
+  sigma=0.5: with log term 599; without 200
+== Table 6: probit(acc)/sqrt(T) (roughly constant within a column if sign is a Gaussian mean test)
+  sigma 0.1 ['0.414', '0.432', '0.407', '-']
+  sigma 0.2 ['0.337', '0.349', '0.341', '0.309']
+  sigma 0.5 ['0.125', '0.145', '0.136', '0.118']
+== FRED window: Jan 2000..Jan 2023 inclusive = 277 months (paper: 276)

@@ -1,0 +1,8 @@
+noise 0.0 (1000 draws, T=100, smoothed as in Algorithm 1)
+  integ  L1 only  83.5 | full Jun11  91.3 | full current  99.4 | L2 only  99.5 | Q/Q share  43.5
+  osc    L1 only  34.6 | full Jun11  69.5 | full current 100.0 | L2 only 100.0 | Q/Q share 100.0
+  rw     L1 only  67.2 | full Jun11  82.3 | full current  97.2 | L2 only  98.0 | Q/Q share  35.9
+noise 0.05 (1000 draws, T=100, smoothed as in Algorithm 1)
+  integ  L1 only  78.7 | full Jun11  86.8 | full current  98.5 | L2 only  98.3 | Q/Q share  28.4
+  osc    L1 only  32.0 | full Jun11  69.3 | full current 100.0 | L2 only 100.0 | Q/Q share 100.0
+  rw     L1 only  67.1 | full Jun11  81.3 | full current  97.0 | L2 only  97.6 | Q/Q share  25.0

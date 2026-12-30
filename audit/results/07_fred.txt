@@ -1,0 +1,53 @@
+PAPER 2004-07 (48) Q/Q Deriv FED->UN
+  2004-01..2007-12 n=48 raw                     Q/E C(F>U)=0.504 C(U>F)=0.865 p=0.002 | May30 UN -> FED Deriv 0.345 | Jun11 UN -> FED Deriv 0.345 | current UN -> FED deriv 0.362
+  2004-01..2007-12 n=48 smoothed in window      Q/Q C(F>U)=0.840 C(U>F)=0.908 p=0.232 | May30 UN -> FED Deriv 0.090 | Jun11 UN -> FED Deriv 0.090 | current FED -> UN hyst 0.064
+  2004-01..2007-12 n=48 smoothed on full series E/Q C(F>U)=0.848 C(U>F)=0.866 p=0.785 | May30 UN -> FED Hyste 0.664 | Jun11 FED -> UN Hyste 0.030 | current FED -> UN hyst 0.030
+     Granger raw levels, min p over lags 1..6: FED->UN 0.000  UN->FED 0.051
+PAPER 2007-09 (24) Q/Q Hyst FED->UN
+  2007-01..2008-12 n=24 raw                     E/E C(F>U)=0.864 C(U>F)=0.412 p=0.015 | May30 FED -> UN Deriv 0.452 | Jun11 FED -> UN Deriv 0.452 | current FED -> UN deriv 0.452
+  2007-01..2008-12 n=24 smoothed in window      Q/Q C(F>U)=0.991 C(U>F)=0.580 p=0.000 | May30 FED -> UN Deriv 0.411 | Jun11 FED -> UN Deriv 0.411 | current UN -> FED hyst 0.130
+  2007-01..2008-12 n=24 smoothed on full series Q/E C(F>U)=0.986 C(U>F)=0.483 p=0.000 | May30 FED -> UN Deriv 0.503 | Jun11 FED -> UN Deriv 0.503 | current FED -> UN deriv 0.503
+     Granger raw levels, min p over lags 1..3: FED->UN 0.092  UN->FED 0.173
+  2007-07..2009-06 n=24 raw                     E/Q C(F>U)=0.825 C(U>F)=0.610 p=0.171 | May30 FED -> UN Deriv 0.215 | Jun11 FED -> UN Deriv 0.215 | current UN -> FED hyst 0.333
+  2007-07..2009-06 n=24 smoothed in window      Q/Q C(F>U)=0.969 C(U>F)=0.938 p=0.364 | May30 FED -> UN Deriv 0.080 | Jun11 FED -> UN Deriv 0.080 | current UN -> FED hyst 0.339
+  2007-07..2009-06 n=24 smoothed on full series Q/Q C(F>U)=0.879 C(U>F)=0.808 p=0.444 | May30 FED -> UN Deriv 0.071 | Jun11 FED -> UN Deriv 0.071 | current UN -> FED hyst 0.298
+     Granger raw levels, min p over lags 1..3: FED->UN 0.003  UN->FED 0.208
+  2007-12..2009-11 n=24 raw                     E/Q C(F>U)=0.906 C(U>F)=0.649 p=0.067 | May30 FED -> UN Deriv 0.152 | Jun11 FED -> UN Deriv 0.152 | current UN -> FED hyst 0.339
+  2007-12..2009-11 n=24 smoothed in window      Q/Q C(F>U)=0.966 C(U>F)=0.870 p=0.080 | May30 FED -> UN Deriv 0.055 | Jun11 FED -> UN Deriv 0.055 | current UN -> FED hyst 0.317
+  2007-12..2009-11 n=24 smoothed on full series Q/Q C(F>U)=0.952 C(U>F)=0.860 p=0.163 | May30 FED -> UN Hyste 0.390 | Jun11 UN -> FED Hyste 0.305 | current UN -> FED hyst 0.305
+     Granger raw levels, min p over lags 1..3: FED->UN 0.000  UN->FED 0.558
+  2008-01..2009-12 n=24 raw                     E/Q C(F>U)=0.882 C(U>F)=0.644 p=0.119 | May30 FED -> UN Deriv 0.193 | Jun11 FED -> UN Deriv 0.193 | current UN -> FED hyst 0.328
+  2008-01..2009-12 n=24 smoothed in window      Q/Q C(F>U)=0.979 C(U>F)=0.876 p=0.023 | May30 FED -> UN Deriv 0.099 | Jun11 FED -> UN Deriv 0.099 | current UN -> FED hyst 0.273
+  2008-01..2009-12 n=24 smoothed on full series Q/Q C(F>U)=0.944 C(U>F)=0.854 p=0.207 | May30 FED -> UN Deriv 0.079 | Jun11 FED -> UN Deriv 0.079 | current UN -> FED hyst 0.294
+     Granger raw levels, min p over lags 1..3: FED->UN 0.000  UN->FED 0.281
+PAPER 2015-18 (36) Q/F Hyst UN->FED
+  2015-01..2017-12 n=36 raw                     E/Q C(F>U)=0.347 C(U>F)=0.545 p=0.351 | May30 UN -> FED Deriv 0.199 | Jun11 UN -> FED Deriv 0.199 | current FED -> UN hyst 0.203
+  2015-01..2017-12 n=36 smoothed in window      E/Q C(F>U)=0.514 C(U>F)=0.524 p=0.959 | May30 UN -> FED Hyste 0.643 | Jun11 FED -> UN Hyste 0.179 | current FED -> UN hyst 0.179
+  2015-01..2017-12 n=36 smoothed on full series Q/Q C(F>U)=0.548 C(U>F)=0.669 p=0.473 | May30 UN -> FED Deriv 0.122 | Jun11 UN -> FED Deriv 0.122 | current FED -> UN hyst 0.177
+     Granger raw levels, min p over lags 1..4: FED->UN 0.038  UN->FED 0.039
+  2015-12..2018-11 n=36 raw                     Q/E C(F>U)=0.371 C(U>F)=0.442 p=0.754 | May30 UN -> FED Deriv 0.072 | Jun11 UN -> FED Deriv 0.072 | current FED -> UN hyst 0.120
+  2015-12..2018-11 n=36 smoothed in window      Q/Q C(F>U)=0.581 C(U>F)=0.742 p=0.292 | May30 UN -> FED Deriv 0.160 | Jun11 UN -> FED Deriv 0.160 | current FED -> UN hyst 0.100
+  2015-12..2018-11 n=36 smoothed on full series Q/Q C(F>U)=0.652 C(U>F)=0.699 p=0.758 | May30 UN -> FED Deriv 0.061 | Jun11 UN -> FED Deriv 0.061 | current FED -> UN hyst 0.125
+     Granger raw levels, min p over lags 1..4: FED->UN 0.018  UN->FED 0.003
+  2016-01..2018-12 n=36 raw                     Q/Q C(F>U)=0.476 C(U>F)=0.542 p=0.737 | May30 UN -> FED Deriv 0.067 | Jun11 UN -> FED Deriv 0.067 | current FED -> UN hyst 0.119
+  2016-01..2018-12 n=36 smoothed in window      Q/Q C(F>U)=0.694 C(U>F)=0.744 p=0.703 | May30 UN -> FED Hyste 0.645 | Jun11 FED -> UN Hyste 0.142 | current FED -> UN hyst 0.142
+  2016-01..2018-12 n=36 smoothed on full series Q/Q C(F>U)=0.693 C(U>F)=0.712 p=0.891 | May30 UN -> FED Hyste 0.667 | Jun11 FED -> UN Hyste 0.166 | current FED -> UN hyst 0.166
+     Granger raw levels, min p over lags 1..4: FED->UN 0.083  UN->FED 0.002
+PAPER 2022-23 (12) Q/Q Hyst FED->UN
+  2022-01..2022-12 n=12 raw                     Q/Q C(F>U)=0.942 C(U>F)=0.881 p=0.724 | May30 UN -> FED Deriv 0.058 | Jun11 UN -> FED Deriv 0.058 | current FED -> UN hyst 0.325
+  2022-01..2022-12 n=12 smoothed in window      Q/Q C(F>U)=0.983 C(U>F)=0.998 p=0.240 | May30 UN -> FED Hyste 0.171 | Jun11 FED -> UN Hyste 0.414 | current FED -> UN hyst 0.414
+  2022-01..2022-12 n=12 smoothed on full series Q/Q C(F>U)=0.907 C(U>F)=0.999 p=0.064 | May30 UN -> FED Deriv 0.072 | Jun11 UN -> FED Deriv 0.072 | current FED -> UN hyst 0.352
+     Granger raw levels, min p over lags 1..1: FED->UN 0.495  UN->FED 0.024
+  2022-02..2023-01 n=12 raw                     Q/E C(F>U)=0.579 C(U>F)=0.845 p=0.585 | May30 UN -> FED Deriv 0.111 | Jun11 UN -> FED Deriv 0.111 | current FED -> UN hyst 0.293
+  2022-02..2023-01 n=12 smoothed in window      Q/Q C(F>U)=0.986 C(U>F)=0.998 p=0.327 | May30 UN -> FED Hyste 0.372 | Jun11 FED -> UN Hyste 0.314 | current FED -> UN hyst 0.314
+  2022-02..2023-01 n=12 smoothed on full series Q/E C(F>U)=0.961 C(U>F)=0.987 p=0.589 | May30 UN -> FED Hyste 0.310 | Jun11 FED -> UN Hyste 0.345 | current FED -> UN hyst 0.345
+     Granger raw levels, min p over lags 1..1: FED->UN 0.160  UN->FED 0.097
+PAPER 2000-23 (276) F/F Deriv FED->UN
+  2000-01..2022-12 n=276 raw                     F/F C(F>U)=0.150 C(U>F)=0.146 p=0.966 | May30 FED -> UN Hyste 0.299 | Jun11 FED -> UN Hyste 0.163 | current FED -> UN hyst 0.163
+  2000-01..2022-12 n=276 smoothed in window      F/F C(F>U)=0.272 C(U>F)=0.157 p=0.170 | May30 FED -> UN Deriv 0.117 | Jun11 FED -> UN Deriv 0.117 | current FED -> UN hyst 0.247
+  2000-01..2022-12 n=276 smoothed on full series F/F C(F>U)=0.272 C(U>F)=0.167 p=0.206 | May30 FED -> UN Deriv 0.116 | Jun11 FED -> UN Deriv 0.116 | current FED -> UN hyst 0.246
+     Granger raw levels, min p over lags 1..12: FED->UN 0.000  UN->FED 0.015
+  2000-01..2023-01 n=277 raw                     F/F C(F>U)=0.149 C(U>F)=0.141 p=0.928 | May30 FED -> UN Hyste 0.299 | Jun11 FED -> UN Hyste 0.164 | current FED -> UN hyst 0.164
+  2000-01..2023-01 n=277 smoothed in window      F/F C(F>U)=0.272 C(U>F)=0.157 p=0.164 | May30 FED -> UN Deriv 0.111 | Jun11 FED -> UN Deriv 0.111 | current FED -> UN hyst 0.248
+  2000-01..2023-01 n=277 smoothed on full series F/F C(F>U)=0.272 C(U>F)=0.157 p=0.164 | May30 FED -> UN Deriv 0.111 | Jun11 FED -> UN Deriv 0.111 | current FED -> UN hyst 0.248
+     Granger raw levels, min p over lags 1..12: FED->UN 0.000  UN->FED 0.015
